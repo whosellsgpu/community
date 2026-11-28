@@ -47,6 +47,12 @@ This community is an open place to close that gap: ask for compute, offer comput
 
 See something that breaks these rules? Use **Report** on the post.
 
+## Credits and licence
+
+This forum is built on [Discussion Kit](https://github.com/NotReeceHarris/discussion-kit) by [Reece Harris](https://github.com/NotReeceHarris), an open-source forum that runs on GitHub Discussions. Thank you to Reece for making it.
+
+Discussion Kit is licensed under the [GNU General Public License v3.0](LICENSE), so this forum, including our changes, is licensed under GPL-3.0 as well. You're free to use, change and share it under those terms.
+
 ---
 
 <p align="center">
